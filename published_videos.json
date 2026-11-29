@@ -1663,5 +1663,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Building_coastal_stilt_home_20261026042703.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
