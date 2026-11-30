@@ -1676,5 +1676,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Cabin_construction_time-lapse_085f6e78.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
