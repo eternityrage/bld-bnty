@@ -1689,5 +1689,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Skyscraper_construction_in_city_20261026042703.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
