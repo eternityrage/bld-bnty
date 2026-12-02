@@ -1702,5 +1702,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Building_modern_timber_cabin_20261027021037.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
