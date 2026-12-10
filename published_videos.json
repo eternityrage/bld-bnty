@@ -1793,5 +1793,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Urban_townhouse_construction_tim\u2026_44dfb6cf.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
