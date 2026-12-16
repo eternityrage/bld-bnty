@@ -1871,5 +1871,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Residential_house_construction_t\u2026_20261026042703_2.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
