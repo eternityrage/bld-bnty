@@ -1897,5 +1897,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Residential_home_construction_ti\u2026_4290b554.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
