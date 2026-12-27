@@ -2027,5 +2027,18 @@
         "platform": "facebook_story"
       }
     ]
+  },
+  {
+    "filename": "Building_Scandinavian_minimalist\u2026_f4646bbe.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      }
+    ]
   }
 ]
